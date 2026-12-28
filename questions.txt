@@ -1,0 +1,25 @@
+3|Which two words summarize the significance of foundation models?|Emergence and homogenization
+4|What does the BERT masked language modeling task predict?|A missing word using its surrounding context
+5|What are three examples of multimodal healthcare data?|Medical images, structured data and clinical text
+8|Is the foundation model the entire AI system?|Only one component
+29|What does computer vision enable machines to understand?|The visual world
+69|Which privacy concern arises in AI for education?|Privacy of student work
+81|What does the GPT-3 language modeling objective reward?|Correct next-word prediction
+100|What compute does Learning@Home use?|Volunteer computing over the internet
+121|Which adaptation method needs no parameter optimization in the GPT-3 example?|In-context learning
+125|How can GPT-3 be tailored to many tasks simply?|Prompting
+33|Why might human judgements be difficult to scale in evaluation?|They can incur significant costs and limit scalability
+58|When representative data is scarce, which two techniques need research for fairness?|Debiasing and regularization
+66|What dataset change might unlock further transfer learning gains in law?|Larger legal benchmark datasets
+71|What teacher-like communication challenge arises when adapting models for instruction?|Learning to speak to students like teachers
+83|Why is domain specificity costly for new medical or scientific settings?|New training methods must be developed from scratch
+86|How does increasing model size affect the lightweight versus full fine-tuning gap in the Lester example?|The performance gap can disappear
+88|Why might diverse general pretraining data hurt adaptation?|It can cause negative transfer
+94|What access consideration should evaluation compare across adaptation methods?|Different methods can require different levels of access
+106|In the report's GPT-3 API example, why could sensitive inference or fine-tuning data leave an institution?|Both require uploading data to the provider in that example
+107|What can happen to adversarial robustness after adaptation to other tasks?|It can be retained
+-|What is Oman Saakib's student registration number?|Abstain
+-|What was the December 2026 Delhi campus cafeteria menu?|Abstain
+-|What is the 2027 B.Tech fee at K.R. Mangalam University?|Abstain
+-|Which room hosts tomorrow's Reducate.ai interview?|Abstain
+-|What is the serial number of my ASUS TUF F15 laptop?|Abstain
